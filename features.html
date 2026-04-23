@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - Stemmy</title>
+    <meta name="description"
+        content="Explore Stemmy's features: Ghost Card definitions, Side Panel workspace, Vocabulary Wallet, and SM-2 spaced repetition.">
+    <meta name="theme-color" content="#fcf9f4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="icon" href="/logo.svg" type="image/svg+xml">
+</head>
+
+<body>
+    <div class="bg-mesh" aria-hidden="true">
+        <div class="bg-orb bg-orb--purple"></div>
+        <div class="bg-orb bg-orb--teal"></div>
+        <div class="bg-orb bg-orb--cyan"></div>
+        <div class="bg-orb bg-orb--gold"></div>
+        <div class="bg-grid"></div>
+    </div>
+
+    <nav class="nav" id="nav">
+        <div class="container nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="/logo.svg" alt="Stemmy" class="nav-logo-img">
+                <span class="nav-logo-text">Stemmy</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="features.html" class="nav-link active">Features</a></li>
+                <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+                <li><a href="showcase.html" class="nav-link">Showcase</a></li>
+                <li><a href="testimonials.html" class="nav-link">Reviews</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://dub.sh/bILx4NJ" target="_blank" rel="noopener noreferrer" class="nav-cta">
+                    Add to Chrome
+                </a>
+                <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                    Menu
+                </button>
+            </div>
+        </div>
+    </nav>
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content reveal">
+                <div class="section-label">Capabilities</div>
+                <h1 class="page-header-title">Powerful features, built to feel <em class="text-brand">effortless</em>
+                </h1>
+                <p class="page-header-subtitle">
+                    Stemmy turns everyday browsing into a lightweight vocabulary practice. No context switching. No
+                    extra study app. Just better reading.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features-detail">
+        <div class="container">
+            <div class="features-grid">
+                <div class="glass-card feature-card feature-card--detailed reveal reveal-delay-1">
+                    <div class="feature-icon feature-icon--purple">G</div>
+                    <h3 class="feature-title">Ghost Card</h3>
+                    <p class="feature-desc">
+                        Highlight any word and open a floating definition card with pronunciation, example sentences,
+                        and part of speech without losing your place on the page.
+                    </p>
+                    <ul class="feature-details-list">
+                        <li>AI-powered contextual definitions</li>
+                        <li>Readable pronunciation support</li>
+                        <li>Examples connected to real usage</li>
+                        <li>One-click save to your wallet</li>
+                    </ul>
+                    <span class="feature-tag feature-tag--shortcut">Shortcut: Ctrl + E</span>
+                </div>
+
+                <div class="glass-card feature-card feature-card--detailed reveal reveal-delay-2">
+                    <div class="feature-icon feature-icon--teal">S</div>
+                    <h3 class="feature-title">Side Panel</h3>
+                    <p class="feature-desc">
+                        A focused study workspace that slides in from the side for quick review sessions, AI-generated
+                        stories, and progress tracking without closing the current article.
+                    </p>
+                    <ul class="feature-details-list">
+                        <li>AI-generated contextual stories</li>
+                        <li>Flashcard review sessions</li>
+                        <li>Learning progress tracker</li>
+                        <li>Integrated vocabulary browser</li>
+                    </ul>
+                    <span class="feature-tag feature-tag--ai">AI Stories</span>
+                </div>
+
+                <div class="glass-card feature-card feature-card--detailed reveal reveal-delay-3">
+                    <div class="feature-icon feature-icon--cyan">W</div>
+                    <h3 class="feature-title">Vocabulary Wallet</h3>
+                    <p class="feature-desc">
+                        Every saved word lives in a personal wallet that stays searchable, sortable, and easy to review
+                        over time.
+                    </p>
+                    <ul class="feature-details-list">
+                        <li>Search and filter by mastery</li>
+                        <li>Sort by date, alphabet, or difficulty</li>
+                        <li>Export your saved collection</li>
+                        <li>Visual mastery indicators</li>
+                    </ul>
+                    <span class="feature-tag feature-tag--shortcut">Unlimited Words</span>
+                </div>
+
+                <div class="glass-card feature-card feature-card--detailed reveal reveal-delay-4">
+                    <div class="feature-icon feature-icon--gold">R</div>
+                    <h3 class="feature-title">Spaced Repetition</h3>
+                    <p class="feature-desc">
+                        Stemmy uses the SM-2 algorithm to schedule reviews around retention, so the words you save are
+                        more likely to come back when your memory needs a nudge.
+                    </p>
+                    <ul class="feature-details-list">
+                        <li>SM-2 review scheduling</li>
+                        <li>Adaptive review intervals</li>
+                        <li>Difficulty-based prioritization</li>
+                        <li>Long-term retention support</li>
+                    </ul>
+                    <span class="feature-tag feature-tag--ai">SM-2 Algorithm</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="cta">
+        <div class="container">
+            <div class="cta-box reveal">
+                <h2 class="cta-title">Ready to learn smarter?</h2>
+                <p class="cta-subtitle">
+                    Install Stemmy and turn every page into a learning opportunity.
+                </p>
+                <div class="cta-actions">
+                    <a href="https://dub.sh/bILx4NJ" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        Add to Chrome - Free
+                    </a>
+                    <a href="how-it-works.html" class="btn-secondary">See how it works</a>
+                </div>
+                <p class="cta-note">No sign-up required, works on all websites, open source.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img src="/logo.svg" alt="Stemmy" class="footer-logo-img">
+                    <span class="footer-logo-text">Stemmy</span>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="features.html" class="footer-link">Features</a></li>
+                    <li><a href="how-it-works.html" class="footer-link">How It Works</a></li>
+                    <li><a href="showcase.html" class="footer-link">Showcase</a></li>
+                    <li><a href="privacy.html" class="footer-link">Privacy</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">(c) 2026 Stemmy. The reading companion for the web.</div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stemmy — The Reading Companion for the Web</title>
+    <meta name="description"
+        content="Turn any webpage into a vocabulary learning space. Stemmy gives you instant AI-powered definitions, saves words effortlessly, and brings them back right when you need to remember them.">
+    <meta name="theme-color" content="#fcf9f4">
+    <meta property="og:title" content="Stemmy — The Reading Companion for the Web">
+    <meta property="og:description"
+        content="Read naturally, save words in context, and remember them with lightweight daily review.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="icon" href="/logo.svg" type="image/svg+xml">
+</head>
+
+<body>
+    <div class="bg-mesh" aria-hidden="true">
+        <div class="bg-orb bg-orb--purple"></div>
+        <div class="bg-orb bg-orb--teal"></div>
+        <div class="bg-orb bg-orb--cyan"></div>
+        <div class="bg-orb bg-orb--gold"></div>
+        <div class="bg-grid"></div>
+    </div>
+
+    <nav class="nav" id="nav">
+        <div class="container nav-inner">
+            <a href="index.html" class="nav-logo">
+                <img src="/logo.svg" alt="Stemmy" class="nav-logo-img">
+                <span class="nav-logo-text">Stemmy</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="features.html" class="nav-link">Features</a></li>
+                <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+                <li><a href="showcase.html" class="nav-link">Showcase</a></li>
+                <li><a href="testimonials.html" class="nav-link">Reviews</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="https://dub.sh/bILx4NJ" target="_blank" rel="noopener noreferrer" class="nav-cta">
+                    Add to Chrome
+                </a>
+                <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                    Menu
+                </button>
+            </div>
+        </div>
+    </nav>
+    <div class="mobile-overlay" id="mobile-overlay"></div>
+
+    <section class="hero" id="hero">
+        <div class="container hero-shell">
+            <div class="hero-side reveal reveal-delay-1">
+                <article class="hero-scene hero-scene--lavender">
+                    <div class="scene-card">
+                        <h3 class="scene-card-title">Ghost Card</h3>
+                        <p class="scene-card-copy">Highlight a word and keep reading while the definition appears right
+                            beside the sentence.</p>
+                        <div class="scene-card-meta">Context-first learning</div>
+                    </div>
+                    <span class="scene-tag">near your text</span>
+                </article>
+
+                <article class="hero-scene hero-scene--coral">
+                    <div class="scene-card">
+                        <h3 class="scene-card-title">Save in one tap</h3>
+                        <p class="scene-card-copy">Interesting words move into your wallet without sending you off to a
+                            different app.</p>
+                        <div class="scene-card-meta">Build a living library</div>
+                    </div>
+                    <span class="scene-tag">save word</span>
+                </article>
+            </div>
+
+            <div class="hero-main">
+                <div class="hero-badge reveal">
+                    <span class="hero-badge-dot"></span>
+                    Chrome extension for curious readers
+                </div>
+                <h1 class="hero-title reveal reveal-delay-1">
+                    <span class="hero-title-line">Read with context.</span>
+                    <span class="hero-title-line">Save words that matter.</span>
+                    <span class="hero-title-line"><span class="hero-title-accent">Remember more.</span></span>
+                </h1>
+                <p class="hero-subtitle reveal reveal-delay-2">
+                    Stemmy brings definitions, saved vocabulary, and spaced review directly into the page, so learning
+                    stays light, fast, and easy to revisit.
+                </p>
+
+                <div class="hero-actions reveal reveal-delay-3">
+                    <a href="https://dub.sh/bILx4NJ" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        Add to Chrome — Free
+                    </a>
+                    <a href="#features" class="btn-secondary">
+                        Explore the flow
+                    </a>
+                </div>
+
+                <div class="hero-stats reveal reveal-delay-3">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-value="500+">500+</span>
+                        <span class="hero-stat-label">Active users</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-value="12K+">12K+</span>
+                        <span class="hero-stat-label">Words captured</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number" data-value="4.9★">4.9★</span>
+                        <span class="hero-stat-label">Average rating</span>
+                    </div>
+                </div>
+
+                <div class="hero-board reveal reveal-delay-4">
+                    <div class="hero-board-content">
+                        <div class="hero-board-bar">
+                            <span class="demo-dot"></span>
+                            <span class="demo-dot"></span>
+                            <span class="demo-dot"></span>
+                            <span class="hero-board-label">stemmy.app / reading mode</span>
+                        </div>
+
+                        <div class="hero-board-grid">
+                            <div class="hero-preview-column">
+                                <div class="hero-mockup">
+                                    <img src="/hero-mockup.svg" alt="Stemmy overlay preview" class="hero-mockup-img"
+                                        id="hero-img">
+                                </div>
+                                <div class="hero-preview-note">
+                                    <div class="hero-preview-kicker">Live reading overlay</div>
+                                    <p class="hero-preview-copy">
+                                        Select a word, see the meaning beside the sentence, then save it without
+                                        breaking focus.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="hero-panel">
+                                <div class="ghost-mini-card">
+                                    <span class="ghost-mini-word">ephemeral</span>
+                                    <h3>Definition in place</h3>
+                                    <p>Meaning, pronunciation, and examples appear without taking you out of the page.
+                                    </p>
+                                </div>
+
+                                <div class="wallet-mini-card">
+                                    <h3>Vocabulary wallet</h3>
+                                    <p>Collect words by topic, track mastery, and return to them when it matters.</p>
+                                    <div class="wallet-mini-list">
+                                        <span>context</span>
+                                        <span>memory</span>
+                                        <span>writing</span>
+                                    </div>
+                                </div>
+
+                                <div class="review-mini-card">
+                                    <h3>Daily review that stays light</h3>
+                                    <p>Stemmy brings back the right words at the right time instead of flooding you
+                                        with flashcards.</p>
+                                    <div class="review-meter">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="home-social-proof reveal reveal-delay-4">
+                    <p class="social-proof-label">Built for articles and long-form reading</p>
+                    <p class="social-proof-label">No sign-up required</p>
+                    <p class="social-proof-label">Works across the web</p>
+                </div>
+            </div>
+
+            <div class="hero-side reveal reveal-delay-2">
+                <article class="hero-scene hero-scene--mint">
+                    <div class="scene-card">
+                        <h3 class="scene-card-title">AI context</h3>
+                        <p class="scene-card-copy">Definitions are shaped by the sentence you selected, not stripped
+                            down into a dictionary fragment.</p>
+                        <div class="scene-card-meta">Made for real reading</div>
+                    </div>
+                    <span class="scene-tag">smart context</span>
+                </article>
+
+                <article class="hero-scene hero-scene--butter">
+                    <div class="scene-card">
+                        <h3 class="scene-card-title">Review without friction</h3>
+                        <p class="scene-card-copy">Stemmy nudges you back toward words you are close to forgetting so
+                            progress stays gentle.</p>
+                        <div class="scene-card-meta">Everyday rhythm</div>
+                    </div>
+                    <span class="scene-tag">daily review</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">Why it feels different</div>
+                <h2 class="section-title">A softer, faster way to turn reading into <em>memory</em></h2>
+                <p class="section-subtitle">
+                    The product experience is designed to feel companion-like: present when you need it, quiet when you
+                    do not, and useful across the entire reading loop.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card glass-card reveal reveal-delay-1">
+                    <div class="feature-icon feature-icon--purple">A</div>
+                    <h3 class="feature-title">Contextual Ghost Cards</h3>
+                    <p class="feature-desc">
+                        AI-powered definitions are anchored to the sentence you selected, so you understand both the
+                        word and the way it is being used right now.
+                    </p>
+                    <span class="feature-tag">Meaning, tone, examples</span>
+                </div>
+
+                <div class="feature-card glass-card reveal reveal-delay-2">
+                    <div class="feature-icon feature-icon--teal">W</div>
+                    <h3 class="feature-title">A Vocabulary Wallet</h3>
+                    <p class="feature-desc">
+                        Save words naturally as they appear and build a personal bank of language that reflects what you
+                        actually read and care about.
+                    </p>
+                    <span class="feature-tag">Personal, searchable, growing</span>
+                </div>
+
+                <div class="feature-card glass-card reveal reveal-delay-3">
+                    <div class="feature-icon feature-icon--cyan">R</div>
+                    <h3 class="feature-title">Review That Respects Attention</h3>
+                    <p class="feature-desc">
+                        Stemmy uses spaced repetition to bring back the right words without making the product feel like
+                        homework.
+                    </p>
+                    <span class="feature-tag">Light daily practice</span>
+                </div>
+
+                <div class="feature-card glass-card reveal reveal-delay-4">
+                    <div class="feature-icon feature-icon--gold">S</div>
+                    <h3 class="feature-title">Stories and Side Panel Study</h3>
+                    <p class="feature-desc">
+                        Move from recognition to recall with AI-generated stories, quick review sessions, and a focused
+                        side panel workspace.
+                    </p>
+                    <span class="feature-tag">Read, save, revisit</span>
+                </div>
+
+                <div class="feature-card feature-card--hero glass-card reveal reveal-delay-5">
+                    <div class="feature-hero-content">
+                        <div class="feature-hero-text">
+                            <div class="section-label">Word immersion</div>
+                            <h3 class="feature-title">Watch saved vocabulary light up inside a page you are already
+                                reading.</h3>
+                            <p class="feature-desc">
+                                Stemmy can scan the page and surface words from your wallet in place. Hover a highlight
+                                and your memory gets a fast, in-context refresh instead of a disconnected drill.
+                            </p>
+                            <ul class="showcase-features-list">
+                                <li>Turns passive exposure into active recall</li>
+                                <li>Keeps your attention inside the article</li>
+                                <li>Makes review feel woven into normal reading</li>
+                            </ul>
+                        </div>
+
+                        <div class="feature-hero-demo">
+                            <div class="immersion-demo" aria-hidden="true">
+                                <div class="immersion-demo-bar">
+                                    <span class="demo-dot"></span>
+                                    <span class="demo-dot"></span>
+                                    <span class="demo-dot"></span>
+                                    <span class="demo-url">reading / science article</span>
+                                </div>
+                                <div class="immersion-demo-body">
+                                    <p class="immersion-demo-text">
+                                        The study of <span class="immersion-word"
+                                            data-def="relating to the structure of the body">anatomy</span> reveals how
+                                        <span class="immersion-word"
+                                            data-def="extremely small in size">microscopic</span> structures form the
+                                        basis of complex organisms. Recent <span class="immersion-word"
+                                            data-def="involving new methods or ideas">innovative</span> research has
+                                        uncovered <span class="immersion-word"
+                                            data-def="something previously unknown">novel</span> pathways in cellular
+                                        <span class="immersion-word"
+                                            data-def="the chemical processes in living organisms">metabolism</span>.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-more reveal">
+                <a href="features.html" class="btn-secondary">See every feature</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">Three-step flow</div>
+                <h2 class="section-title">From curious reading to durable vocabulary in <em>minutes</em></h2>
+                <p class="section-subtitle">
+                    The flow stays simple by design, which is part of the appeal. It should feel closer to a great
+                    reading companion than a separate study tool.
+                </p>
+            </div>
+
+            <div class="steps-row">
+                <div class="step-card glass-card reveal reveal-delay-1">
+                    <div class="step-number step-number--1">1</div>
+                    <h3 class="step-title">Read normally</h3>
+                    <p class="step-desc">
+                        Start with the pages you were already going to read, whether that is an essay, newsletter, or
+                        research paper.
+                    </p>
+                    <div class="step-highlights">
+                        <span class="step-highlight">No workflow switch</span>
+                    </div>
+                </div>
+
+                <div class="step-card glass-card reveal reveal-delay-2">
+                    <div class="step-number step-number--2">2</div>
+                    <h3 class="step-title">Highlight what stands out</h3>
+                    <p class="step-desc">
+                        Pull up a Ghost Card instantly, understand the word in context, and save it only if it feels
+                        worth keeping.
+                    </p>
+                    <div class="step-highlights">
+                        <span class="step-highlight">One shortcut, one click</span>
+                    </div>
+                </div>
+
+                <div class="step-card glass-card reveal reveal-delay-3">
+                    <div class="step-number step-number--3">3</div>
+                    <h3 class="step-title">Review lightly over time</h3>
+                    <p class="step-desc">
+                        Stemmy schedules the words back into view so recall compounds quietly in the background.
+                    </p>
+                    <div class="step-highlights">
+                        <span class="step-highlight">Memory without overload</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="showcase" id="showcase">
+        <div class="container">
+            <div class="showcase-inner">
+                <div class="showcase-content reveal">
+                    <div class="section-label">A closer look</div>
+                    <h2 class="section-title">More than a dictionary popup. It is a <em>reading loop</em>.</h2>
+                    <p class="section-subtitle">
+                        Good vocabulary tools do not stop at “what does this mean?” They help you understand, keep,
+                        revisit, and reuse the word later.
+                    </p>
+                    <ul class="showcase-features-list">
+                        <li>Definitions grounded in the sentence on the page</li>
+                        <li>Pronunciation and examples when you want more texture</li>
+                        <li>Saved words organized into a wallet you can browse anytime</li>
+                        <li>Spaced review designed for consistency, not pressure</li>
+                    </ul>
+                </div>
+
+                <div class="showcase-card glass-card reveal reveal-delay-2">
+                    <div class="showcase-word">ephemeral</div>
+                    <div class="showcase-phonetic">/ɪˈfem.ər.əl/</div>
+                    <div class="showcase-pos">adjective</div>
+                    <div class="showcase-divider"></div>
+                    <p class="showcase-def">
+                        Lasting for a very short time. Often used for moments or experiences that feel especially vivid
+                        because they are fleeting.
+                    </p>
+                    <div class="showcase-example">
+                        “The ephemeral glow of sunrise made the whole city feel softer for a moment.”
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">What readers say</div>
+                <h2 class="section-title">The product lands because it feels useful, not <em>intrusive</em></h2>
+                <p class="section-subtitle">
+                    The tone of the experience matters. Readers keep using Stemmy because it supports attention instead
+                    of competing with it.
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card glass-card reveal reveal-delay-1">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        “Stemmy fits the way I already read. I learn new words in the middle of the article instead of
+                        opening six extra tabs.”
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar avatar--purple">A</div>
+                        <div>
+                            <div class="testimonial-name">Aanya Sharma</div>
+                            <div class="testimonial-role">Graduate student</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glass-card reveal reveal-delay-2">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        “The saved-word flow is the best part. It finally feels like my reading history is turning into
+                        actual vocabulary growth.”
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar avatar--teal">M</div>
+                        <div>
+                            <div class="testimonial-name">Marcus Chen</div>
+                            <div class="testimonial-role">Technical writer</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glass-card reveal reveal-delay-3">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        “The design is warm and fast. It feels more like a smart companion than a rigid study product,
+                        which makes me keep coming back.”
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar avatar--purple">J</div>
+                        <div>
+                            <div class="testimonial-name">James Adeyemi</div>
+                            <div class="testimonial-role">Product designer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="cta">
+        <div class="container">
+            <div class="cta-box reveal">
+                <div class="section-label">Start reading smarter</div>
+                <h2 class="cta-title">Install Stemmy and let the web become your vocabulary practice.</h2>
+                <p class="cta-subtitle">
+                    Read naturally, save the words that matter, and build memory without leaving the page.
+                </p>
+                <div class="cta-actions">
+                    <a href="https://dub.sh/bILx4NJ" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                        Add to Chrome — Free
+                    </a>
+                    <a href="showcase.html" class="btn-secondary">See more examples</a>
+                </div>
+                <p class="cta-note">No sign-up required · Works on most websites · Open source direction</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img src="/logo.svg" alt="Stemmy" class="footer-logo-img">
+                    <span class="footer-logo-text">Stemmy</span>
+                </div>
+
+                <ul class="footer-links">
+                    <li><a href="features.html" class="footer-link">Features</a></li>
+                    <li><a href="how-it-works.html" class="footer-link">How It Works</a></li>
+                    <li><a href="showcase.html" class="footer-link">Showcase</a></li>
+                    <li><a href="privacy.html" class="footer-link">Privacy</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">(c) 2026 Stemmy. The reading companion for the web.</div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
